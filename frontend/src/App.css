@@ -1,42 +1,64 @@
 #root {
-  max-width: 1280px;
+  width: 100%;
+}
+
+/* Page container and heading styles */
+.page {
   margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+  max-width: 1200px;
+  padding: 2rem 1rem 3rem;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.page-header {
+  margin-bottom: 1.75rem;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  color: #5a6472;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.page-header h1 {
+  margin: 0.4rem 0 0.75rem;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  color: #111827;
 }
 
-.card {
-  padding: 2em;
+.intro {
+  margin: 0;
+  max-width: 70ch;
+  color: #374151;
 }
 
-.read-the-docs {
-  color: #888;
+.team-count {
+  margin: 0.75rem 0 0;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+/* Responsive card list */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.9rem;
+}
+
+.team-card {
+  background: #ffffff;
+  border: 1px solid #d7deea;
+  border-radius: 10px;
+  padding: 0.9rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.team-card h2 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+.team-card p {
+  margin: 0.2rem 0;
 }
